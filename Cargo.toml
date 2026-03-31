@@ -1,0 +1,22 @@
+[package]
+name = "sentinel"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "LLM firewall — prompt injection detection, tool risk enforcement, rate limiting"
+repository = "https://github.com/rohansx/sentinel"
+
+[lib]
+name = "sentinel"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sentinel"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+
+[dev-dependencies]
